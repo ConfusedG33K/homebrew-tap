@@ -75,6 +75,11 @@ jobs:
             new_sha256=$(sha256sum "${tmp_dmg}" | awk '{print $1}')
             rm -f "${tmp_dmg}"
 
+            if [[ ! "${new_sha256}" =~ ^[a-f0-9]{64}$ ]]; then
+              echo "Invalid SHA-256 computed for ${cask_name}: '${new_sha256}'"
+              return 1
+            fi
+
             echo "Computed SHA-256: ${new_sha256}"
 
             sed -i "s/^  version \"[^\"]*\"/  version \"${latest_version}\"/" "${cask_file}"
