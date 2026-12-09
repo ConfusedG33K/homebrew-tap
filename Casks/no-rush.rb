@@ -1,6 +1,6 @@
 cask "no-rush" do
-  version "0.16.2"
-  sha256 "ad77bdd2f24d85a381401b31bc5d7cf6eb3eba9f395e419ba3a2f241b5031119"
+  version "0.16.5"
+  sha256 "99103c5121b11037f961825a932d67f0f835e42f684a2d4abe3529c76f5dc22e"
 
   url "https://github.com/amone-labs/no-rush/releases/download/v#{version}/no-rush_universal.dmg"
   name "No Rush"
