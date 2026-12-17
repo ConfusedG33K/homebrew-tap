@@ -18,7 +18,7 @@ Install a cask directly using:
 
 ```bash
 brew install --cask ConfusedG33K/tap/convoy
-brew install --cask --no-quarantine ConfusedG33K/tap/crease
+brew install --cask ConfusedG33K/tap/crease
 brew install --cask ConfusedG33K/tap/crema
 brew install --cask ConfusedG33K/tap/no-rush
 brew install --cask ConfusedG33K/tap/shuffle
@@ -29,7 +29,7 @@ Or tap the repository first:
 ```bash
 brew tap ConfusedG33K/tap
 brew install --cask convoy
-brew install --cask --no-quarantine crease
+brew install --cask crease
 brew install --cask crema
 brew install --cask no-rush
 brew install --cask shuffle
