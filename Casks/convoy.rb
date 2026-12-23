@@ -1,6 +1,6 @@
 cask "convoy" do
-  version "2.0.0"
-  sha256 "d9f8bf275e214e3495fc94c440b6c390600f3f711129c4e771b3590e63bdd95d"
+  version "2.1.0"
+  sha256 "1850e1d955c1817df1eec4367c04aa21f9a55955e3a615360db13ef588e8fff1"
 
   url "https://github.com/TheDynamicPunk/Convoy/releases/download/v#{version}/Convoy-#{version}.dmg"
   name "Convoy"
