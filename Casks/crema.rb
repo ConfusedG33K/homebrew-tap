@@ -1,6 +1,6 @@
 cask "crema" do
-  version "2.0.1"
-  sha256 "f7555f7f13a8c2f145609e5a3468799815dfca6bdc9859bf43c6541c66dd20de"
+  version "2.0.3"
+  sha256 "ea379e9cef6f0f9c92028baf4b5527a77efe98a3c2e6aede14fca55d24999c9c"
 
   url "https://github.com/colatte/crema/releases/download/v#{version}/Crema-#{version}.dmg"
   name "Crema"
